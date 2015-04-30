@@ -1,4 +1,4 @@
-# Welcome to the ios wiki!
+# Welcome to the android wiki!
 
 Here you can find the links to all relevant documentation.
 
